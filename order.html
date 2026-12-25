@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumbs &amp; Co. | Order</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="logo" href="../index.html">Crumbs <span>&amp; Co.</span></a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="page-banner">
+    <div class="container">
+      <p class="eyebrow">Your favourite treat is waiting</p>
+      <h1>Order Request</h1>
+      <p>Fill in this sample form to choose a bakery treat.</p>
+    </div>
+  </section>
+  <section class="content-section">
+    <div class="container">
+      <form class="form-card" id="orderForm">
+        <h2>Place Your Request</h2>
+        <p>This is a demonstration form for our ICT project. It does not send or store orders.</p>
+        <div class="form-group">
+          <label for="customerName">Your name</label>
+          <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="product">Choose a product</label>
+          <select id="product" name="product" required>
+            <option value="">-- Select a bakery treat --</option>
+            <option>Chocolate Cake</option>
+            <option>Butter Croissant</option>
+            <option>Classic Cookies</option>
+            <option>Blueberry Muffin</option>
+            <option>Cinnamon Roll</option>
+            <option>Banana Bread</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Additional message (optional)</label>
+          <textarea id="message" name="message" placeholder="Any special request?"></textarea>
+        </div>
+        <button class="button" type="submit">Submit Request</button>
+        <div class="notice" id="formNotice" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <h3>Crumbs &amp; Co.</h3>
+    <p>Freshly baked, made with love.</p>
+    <p>ICT Semester Project | Student Bakery Website</p>
+  </div>
+</footer>
+</body>
+</html>
